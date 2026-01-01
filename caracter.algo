@@ -1,0 +1,25 @@
+length ← 0
+words ← 1
+vowels ← 0
+
+READ c
+WHILE c ≠ '.' DO
+    length ← length + 1
+
+    IF c = ' ' THEN
+        words ← words + 1
+    END_IF
+
+    IF c = 'a' OR c = 'e' OR c = 'i' OR c = 'o' OR c = 'u'
+       OR c = 'A' OR c = 'E' OR c = 'I' OR c = 'O' OR c = 'U' THEN
+        vowels ← vowels + 1
+    END_IF
+
+    READ c
+END_WHILE
+
+length ← length + 1   // count the final point
+
+WRITE length
+WRITE words
+WRITE vowels
